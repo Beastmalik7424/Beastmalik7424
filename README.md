@@ -1,16 +1,20 @@
-## Hi there 👋
+# Muhammad Fayyaz Adeel
 
-<!--
-**Beastmalik7424/Beastmalik7424** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Builder of practical free web tools that people actually use**
 
-Here are some ideas to get you started:
+### 🚀 Live Product
+**[Calculate All In One](https://calculateallinone.vercel.app)**  
+Free all-in-one online calculator suite — Math, Finance, Conversion, Health & more.  
+Fast • Clean • Mobile-first • No signup required
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Build
+- High-quality free tools focused on real user problems
+- Clean UI + strong performance
+- SEO-friendly calculator pages that rank and convert
+
+### Connect
+- **Website**: [calculateallinone.vercel.app](https://calculateallinone.vercel.app)
+- **Email**: malikadeelbhatti@gmail.com
+
+---
+Open to collaborations on useful free tools.
